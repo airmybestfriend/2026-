@@ -1,0 +1,35 @@
+# 依赖
+node_modules/
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 日志
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sequelize CLI
+.sequelizerc.local
+
+# SQLite 数据库文件（运行时生成）
+data/
+!data/.gitkeep
+
+# 测试
+coverage/
+.nyc_output/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# 构建产物
+dist/
+build/
