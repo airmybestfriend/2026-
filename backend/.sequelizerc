@@ -1,3 +1,10 @@
-{
-  "path": "src/config/sequelize.js"
-}
+// 兼容 sequelize-cli 与自定义启动入口
+// 指向 backend/src/config/sequelize.js
+const path = require('path');
+
+module.exports = {
+  config: path.resolve(__dirname, 'src/config/sequelize.js'),
+  'models-path': path.resolve(__dirname, 'src/models'),
+  'seeders-path': path.resolve(__dirname, 'seeders'),
+  'migrations-path': path.resolve(__dirname, 'migrations'),
+};
